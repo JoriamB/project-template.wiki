@@ -36,6 +36,7 @@ Rekenen
 -	Schattend rekenen
 
 Bewegingsonderwijs
+
 Kunstzinnige oriëntatie
 
 [Bron 1](https://www.heutinkvoorthuis.nl/nl/dit-leert-je-kind-in-groep-7/news/147/)
