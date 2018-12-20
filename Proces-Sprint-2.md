@@ -5,16 +5,16 @@ Aandachtspunten:
 * Events afhandelen.
 * Stats wijzigen bij event
 
-**Wijziging structuur code**
+**Wijziging structuur code** | 
 Tijdens sprint 2 zijn is er meer structuur aangebracht in de code. Deze wijzigingen waren noodzakelijk om de code efficiënter in te zetten en minder te dupliceren. Om dit te realiseren is het oude UML-diagram (v1.0) geüpdatet naar een nieuwe versie (v2.0). De code is opgebouwd aan de hand van views, helper en entities. 
 
 ![](https://github.com/JoriamB/project-template/blob/master/Documents/Class_diagram1-001.jpg)
 
-**Toevoegen MouseHelper**
+**Toevoegen MouseHelper** | 
 Om de events op een correcte manier af te handelen is overgestapt op een MouseHelper. Deze is dusdanig opgebouwd dat deze ook in de minigames ingezet kan worden. Bepaalde waarden zijn tot nu toe nog niet relevant, maar zijn toegevoegd voor latere inzet.
 
-**Events afhandelen**
+**Events afhandelen** | 
 Tijdens het afhandelen van de events hadden we het animationFrame als obstakel. Het toevoegen van de waarde bij de huidige waarde ging door tot het event afgelopen was. Dit ging echter 60x i.p.v. 1x. De code is na onderzoek aangepast, hier door wordt het event correct afgehandeld.
 
-**Stats wijzigen**
+**Stats wijzigen** | 
 De balkjes die de stats toonden waren statisch. Deze worden nu na het detecteren van een bepaald event aangepast.
