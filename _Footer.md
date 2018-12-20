@@ -1,1 +1,1 @@
-<a href="">Leeractiviteiten</a>
+<a href="https://github.com/JoriamB/project-template/wiki/Leeractiviteiten">Leeractiviteiten</a>
