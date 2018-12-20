@@ -1,4 +1,4 @@
-Aandachtspunten: 
+**Aandachtspunten** 
 
 * Views aanpassen, view, helpers etc.
 * MouseHelper toevoegen.
