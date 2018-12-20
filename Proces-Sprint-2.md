@@ -1,7 +1,7 @@
 Aandachtspunten: 
 
 * Views aanpassen, view, helpers etc.
-* MouseHeloper toevoegen.
+* MouseHelper toevoegen.
 * Events afhandelen.
 * Stats wijzigen bij event
 
