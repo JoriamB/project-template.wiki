@@ -8,7 +8,7 @@ Aandachtspunten:
 **Wijziging structuur code**
 Tijdens sprint 2 zijn is er meer structuur aangebracht in de code. Deze wijzigingen waren noodzakelijk om de code efficiënter in te zetten en minder te dupliceren. Om dit te realiseren is het oude UML-diagram (v1.0) geüpdatet naar een nieuwe versie (v2.0). De code is opgebouwd aan de hand van views, helper en entities. 
 
-![](https://github.com/JoriamB/project-template/Documents/Class_diagram1.pdf)
+![](https://github.com/JoriamB/project-template/blob/master/Documents/Class_diagram1-001.jpg)
 
 **Toevoegen MouseHelper**
 Om de events op een correcte manier af te handelen is overgestapt op een MouseHelper. Deze is dusdanig opgebouwd dat deze ook in de minigames ingezet kan worden. Bepaalde waarden zijn tot nu toe nog niet relevant, maar zijn toegevoegd voor latere inzet.
