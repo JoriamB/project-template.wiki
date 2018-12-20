@@ -18,3 +18,12 @@ Tijdens het afhandelen van de events hadden we het animationFrame als obstakel. 
 
 **Stats wijzigen** | 
 De balkjes die de stats toonden waren statisch. Deze worden nu na het detecteren van een bepaald event aangepast.
+
+**Feedback doelgroep** |
+Over het algemeen was de doelgroep enthousiast over de game. De speelwijze werd direct begrepen. Dit terwijl sommige elementen nog ontbraken aan de game. Die toevoegingen zouden het geheel vormen, het concept bleef aanspreken. Het gevoel van verantwoordelijkheid om zorg te dragen voor de character en op het juiste moment de juiste activiteiten uit te voeren sprak erg aan. De speelbaarheid en het complete spel was belangrijker dan zaken zoals details en het design.
+
+* Nederlandse taal,  optie voor engelse taal. 
+* Seizoenen aantonen op map & verschil dag en nacht.
+* Meerdere kaarten toevoegen.
+* Character selecteren.
+* Vissen in de vijver.
