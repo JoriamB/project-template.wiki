@@ -29,5 +29,7 @@ Voor de minigame van school is een quiz geïmplementeerd. Dit is door middel van
 
 **Collision FootbalGame** | 
 
-Collision FishingGame | 
+**Collision FishingGame** | 
 
+**Daily stand-ups** | 
+Tijdens de daily stand-ups verliep de sprint gestructureerder dan voorheen. Iedereen wist waar hij/zij met bezig was en waar eventuele knelpunten konden komen. Door deze duidelijk aan te geven kon hier direct op worden geanticipeerd. Zaken werden ook niet meer dubbel verholpen waardoor er efficiënter kon worden gewerkt. 
