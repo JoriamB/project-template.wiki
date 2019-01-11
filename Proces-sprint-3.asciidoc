@@ -8,6 +8,8 @@ Tijdens de derde en laatste sprint zijn de laatste zaken aangepast. Een korte op
 - Quizvragen imolementeren.
 - Collision FootbalGame.
 - Collision FishingGame.
+- Sound effects.
+- Takenlijst geïmplementeerd.
 
 **FishingGame toegevoegd** | 
 In deze sprint moest de minigame fishing nog worden toegevoegd. De doelgroep gaf tijdens het vorige feedback-moment aan dat deze minigame een extra boost zou geven. We hebben de fishingGame makkelijk kunnen implementeren door de al bestaande draw() functies, MouseHelper en andere OOP geprogrammeerde code.
@@ -32,6 +34,12 @@ De goal in de FootbalGame is een button. Als er binnen de grootte van deze butto
 
 **Collision FishingGame** | 
 De vissen binnen de FishingGame worden naar het canvas geschreven door middel van een array. Wanneer er een op een vis een click-event is, wordt deze vis uit de array gewist en dus niet meer op de canvas getekend.
+
+**Sound effect** | 
+Aan de game zijn sound effects toegevoegd om de beleving van de eindgebruiker te verbeteren. 
+
+**Takenlijst geïmplementeerd** | 
+Een must die nog moest worden toegevoegd was de takenlijst. De gebruiker moet nu een takenlijst afwerken om de game te spelen. Met deze takenlijst wordt het educatieve planningsdeel van de game duidelijk gemaakt. Het spel is met deze toevoeging ook direct een essentieel spelelement.
 
 **Daily stand-ups** | 
 Tijdens de daily stand-ups verliep de sprint gestructureerder dan voorheen. Iedereen wist waar hij/zij met bezig was en waar eventuele knelpunten konden komen. Door deze duidelijk aan te geven kon hier direct op worden geanticipeerd. Zaken werden ook niet meer dubbel verholpen waardoor er efficiënter kon worden gewerkt. 
