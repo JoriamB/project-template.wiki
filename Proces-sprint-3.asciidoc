@@ -28,8 +28,10 @@ Om het doel van de game sneller helder te krijgen hebben we een startscherm toeg
 Voor de minigame van school is een quiz geïmplementeerd. Dit is door middel van een array gedaan. Uit deze array worden de vragen naar het canvas geschreven. Het antwoord wordt gecheckt met het juiste antwoord. Wanneer dit antwoord correct blijkt te zijn wordt de score opgehoogd. Wanneer dit niet het geval is, wordt een melding gegeven dat het gekozen antwoord niet het juiste blijkt te zijn.
 
 **Collision FootbalGame** | 
+De goal in de FootbalGame is een button. Als er binnen de grootte van deze button met de bal geklikt wordt zal er een event worden afgehandeld. De grootte van de bal is het middelpunt + de helft van de bal van alle zijden.
 
 **Collision FishingGame** | 
+De vissen binnen de FishingGame worden naar het canvas geschreven door middel van een array. Wanneer er een op een vis een click-event is, wordt deze vis uit de array gewist en dus niet meer op de canvas getekend.
 
 **Daily stand-ups** | 
 Tijdens de daily stand-ups verliep de sprint gestructureerder dan voorheen. Iedereen wist waar hij/zij met bezig was en waar eventuele knelpunten konden komen. Door deze duidelijk aan te geven kon hier direct op worden geanticipeerd. Zaken werden ook niet meer dubbel verholpen waardoor er efficiënter kon worden gewerkt. 
