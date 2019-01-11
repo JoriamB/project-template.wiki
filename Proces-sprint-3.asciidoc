@@ -9,7 +9,7 @@ Tijdens de derde en laatste sprint zijn de laatste zaken aangepast. Een korte op
 - Collision FootbalGame.
 - Collision FishingGame.
 
-FishingGame toegevoegd | 
+**FishingGame toegevoegd** | 
 In deze sprint moest de minigame fishing nog worden toegevoegd. De doelgroep gaf tijdens het vorige feedback-moment aan dat deze minigame een extra boost zou geven. We hebben de fishingGame makkelijk kunnen implementeren door de al bestaande draw() functies, MouseHelper en andere OOP geprogrammeerde code.
 
 Transparantie map | 
