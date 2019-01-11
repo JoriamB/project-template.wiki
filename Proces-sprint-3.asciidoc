@@ -1,0 +1,33 @@
+Tijdens de derde en laatste sprint zijn de laatste zaken aangepast. Een korte opsomming van deze zaken volgt hier onder.
+
+- FishingGame toegevoegd.
+- Transparantie map.
+- Character kiesbaar maken.
+- Taal wijzigen naar Nederlands.
+- Startscherm + uitleg toevoegen.
+- Quizvragen imolementeren.
+- Collision FootbalGame.
+- Collision FishingGame.
+
+FishingGame toegevoegd | 
+In deze sprint moest de minigame fishing nog worden toegevoegd. De doelgroep gaf tijdens het vorige feedback-moment aan dat deze minigame een extra boost zou geven. We hebben de fishingGame makkelijk kunnen implementeren door de al bestaande draw() functies, MouseHelper en andere OOP geprogrammeerde code.
+
+Transparantie map | 
+De map bestond tot deze sprint uit assets met een magenta layer op plaatsen waar dit transparant zou moeten zijn. De magenta is daardoor gewijzigd naar transparant, dit geeft de game direct een andere uitstraling.
+
+Character kiesbaar maken | 
+De doelgroep gaf het laatste feedback-moment aan dat deze hun character wilden kiezen. De afscheiding man/vrouw was de minimale eis die er aan gesteld was. Aan deze minimale eis is voldaan, aangezien verdere uitbreiding niet haalbaar was binnen de gestelde tijd. 
+
+Taal wijzigen naar Nederlands |
+Tijdens het laatste feedback-moment is door observatie naar voren gekomen dat de engelse termen niet begrijpelijk waren voor de doelgroep. We hebben alles wat voorheen engelse omschrijving had vervangen door een Nederlandse omschrijving.
+
+Startscherm + uitleg toevoegen | 
+Om het doel van de game sneller helder te krijgen hebben we een startscherm toegevoegd. Op dit startscherm is een uitleg te vinden. De uitleg ontbrak nog en was wel van cruciale waarde. Dit hebben we waargenomen tijdens de oplevering voor de doelgroep.
+
+Quizvragen implementeren | 
+Voor de minigame van school is een quiz geïmplementeerd. Dit is door middel van een array gedaan. Uit deze array worden de vragen naar het canvas geschreven. Het antwoord wordt gecheckt met het juiste antwoord. Wanneer dit antwoord correct blijkt te zijn wordt de score opgehoogd. Wanneer dit niet het geval is, wordt een melding gegeven dat het gekozen antwoord niet het juiste blijkt te zijn.
+
+Collision FootbalGame | 
+
+Collision FishingGame | 
+
